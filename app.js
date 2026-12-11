@@ -132,20 +132,23 @@
           .join(" · ");
         return `
         <article class="prop-card" data-prop-id="${p.id}" data-category="${p.category}" data-garage="${p.garage}" data-pet="${p.petFriendly}">
-          <img class="prop-card-img" src="${p.cover}" alt="${p.name} — Diamantina MG" loading="lazy">
-          <div class="prop-card-top">
-            <span class="prop-tag">${p.badge}</span>
-            <div class="prop-logo-badge">
-              <img src="${p.logoDark}" alt="Logo ${p.name}" loading="lazy">
+          <div class="prop-card-media">
+            <img class="prop-card-img" src="${p.cover}" alt="${p.name} — Diamantina MG" style="object-position: ${p.coverPosition || "center center"};" loading="lazy">
+            <div class="prop-card-top">
+              <span class="prop-tag">${p.badge}</span>
+              <div class="prop-logo-badge">
+                <img src="${p.logoDark}" alt="Logo ${p.name}" loading="lazy">
+              </div>
             </div>
+            <span class="prop-photo-pill">${p.photos.length} fotos</span>
           </div>
           <div class="prop-card-bottom">
             <h3 class="prop-card-name">${p.name}</h3>
             <div class="prop-card-specs">${specs}</div>
             <p class="prop-card-desc">${p.shortDesc}</p>
             <div class="prop-card-actions">
-              <span class="prop-card-cta">Ver hospedagem & fotos →</span>
-              <span class="prop-photo-count">${p.photos.length} fotos</span>
+              <span class="prop-card-cta">Ver hospedagem &amp; fotos →</span>
+              <span class="prop-photo-count">Galeria completa</span>
             </div>
           </div>
         </article>`;
@@ -266,7 +269,7 @@
 
     if (modalIn) modalIn.value = heroIn?.value || defaults.checkin;
     if (modalOut) modalOut.value = heroOut?.value || defaults.checkout;
-    if (modalGuests) modalGuests.value = `${Math.min(p.guests, 6)} pessoas`;
+    if (modalGuests) modalGuests.value = "5 a 6 pessoas";
 
     renderModalPhoto(0);
     toggleDrawer(false);

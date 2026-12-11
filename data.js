@@ -30,6 +30,7 @@ window.PROPERTIES = [
     petFriendly: true,
     towelsIncluded: false,
     cover: "assets/fotos/00-sitio-candeias/03-vista-externa-ampla.jpg",
+    coverPosition: "center 52%",
     logoDark: "assets/logos/00-sitio-candeias/light-on-dark.png",
     logoLight: "assets/logos/00-sitio-candeias/dark-on-light.png",
     shortDesc:
@@ -93,22 +94,23 @@ window.PROPERTIES = [
     rooms: "4 quartos",
     baths: "2 banheiros",
     garage: true,
-    petFriendly: false,
+    petFriendly: true,
     towelsIncluded: false,
     cover: "assets/fotos/01-casa-vesperata/00-fachada.jpg",
+    coverPosition: "center 45%",
     logoDark: "assets/logos/01-casa-vesperata/light-on-dark.png",
     logoLight: "assets/logos/01-casa-vesperata/dark-on-light.png",
     shortDesc:
-      "Nossa casa principal no Bairro Consolação: espaçosa, com 4 quartos, 2 banheiros, 2 salas, cozinha completa, área externa e garagem privativa.",
+      "Nossa casa principal no Bairro Consolação: espaçosa, com 4 quartos, 2 banheiros, 2 salas, cozinha completa, área externa, garagem privativa e aceita pet.",
     fullDesc:
-      "Localizada no tradicional Bairro Consolação, próxima ao Centro Histórico de Diamantina, a Casa Vesperata é ideal para famílias grandes e grupos que buscam conforto, praticidade e garagem. Acomoda confortavelmente 11 pessoas em cama (com flexibilidade de adaptação para até 12 hóspedes).",
+      "Localizada no tradicional Bairro Consolação, próxima ao Centro Histórico de Diamantina, a Casa Vesperata é ideal para famílias grandes e grupos que buscam conforto, praticidade e garagem. Acomoda confortavelmente 11 pessoas em cama (com flexibilidade de adaptação para até 12 hóspedes) e aceita pets.",
     highlights: [
       "Quarto 1: 3 camas de solteiro",
       "Quarto 2: 2 camas de solteiro",
       "Quarto 3: 1 cama (adaptável com +1 cama quando necessário)",
       "Quarto 4: 1 cama de casal + 2 camas de solteiro",
       "2 banheiros completos, 2 salas amplas, cozinha equipada e área coberta",
-      "Garagem privativa e Wi-Fi rápido",
+      "Garagem privativa, Wi-Fi rápido e aceita pet (mediante taxa)",
     ],
     photos: [
       "assets/fotos/01-casa-vesperata/00-fachada.jpg",
@@ -139,20 +141,21 @@ window.PROPERTIES = [
     rooms: "3 quartos",
     baths: "1 banheiro",
     garage: false,
-    petFriendly: false,
+    petFriendly: true,
     towelsIncluded: false,
     cover: "assets/fotos/02-casa-lapidada/01-sala-tv-varanda.jpg",
+    coverPosition: "center center",
     logoDark: "assets/logos/02-casa-lapidada/light-on-dark.png",
     logoLight: "assets/logos/02-casa-lapidada/dark-on-light.png",
     shortDesc:
-      "Aconchegante e bem distribuída para grupos de até 10 pessoas, com 3 quartos amplos, sala com TV, varanda, copa e cozinha completa.",
+      "Aconchegante e bem distribuída para grupos de até 10 pessoas, com 3 quartos amplos, sala com TV, varanda, copa, cozinha completa e aceita pet.",
     fullDesc:
-      "Situada no Bairro Consolação, a Casa Lapidada oferece excelente custo-benefício para famílias e turmas de amigos que vêm aproveitar o Carnaval, a Vesperata e os passeios históricos de Diamantina. Ambientes claros, cozinha prática e Wi-Fi.",
+      "Situada no Bairro Consolação, a Casa Lapidada oferece excelente custo-benefício para famílias e turmas de amigos que vêm aproveitar o Carnaval, a Vesperata e os passeios históricos de Diamantina. Ambientes claros, cozinha prática, Wi-Fi e aceita pets.",
     highlights: [
       "Acomoda até 10 hóspedes em 3 quartos amplos (camas de casal e solteiro)",
       "1 banheiro social, sala de estar com TV e acesso à varanda",
       "Copa com mesa grande e cozinha equipada com fogão e geladeira",
-      "Wi-Fi disponível · Localização prática no Bairro Consolação",
+      "Aceita pet mediante taxa · Wi-Fi disponível",
       "Não possui garagem interna (estacionamento tranquilo na rua)",
     ],
     photos: [
@@ -184,21 +187,22 @@ window.PROPERTIES = [
     rooms: "3 quartos",
     baths: "1 banheiro",
     garage: false,
-    petFriendly: false,
+    petFriendly: true,
     towelsIncluded: false,
     cover: "assets/fotos/03-recanto-cachoeira-dos-cristais/01-vista-serra-diamantina.jpg",
+    coverPosition: "center 58%",
     logoDark: "assets/logos/03-recanto-cachoeira-dos-cristais/light-on-dark.png",
     logoLight: "assets/logos/03-recanto-cachoeira-dos-cristais/dark-on-light.png",
     shortDesc:
-      "Vista encantadora para as montanhas de Diamantina, 3 quartos para até 9 pessoas, cozinha equipada com airfryer, sala de estar e área de serviço.",
+      "Vista encantadora para as montanhas de Diamantina, 3 quartos para até 9 pessoas, cozinha equipada com airfryer, sala de estar, área de serviço e aceita pet.",
     fullDesc:
-      "O Recanto Cachoeira dos Cristais combina localização tranquila no Bairro Consolação com uma bela vista aberta para a Serra do Espinhaço. Perfeita para famílias e grupos de até 9 pessoas em passeios pelas cachoeiras e centro histórico.",
+      "O Recanto Cachoeira dos Cristais combina localização tranquila no Bairro Consolação com uma bela vista aberta para a Serra do Espinhaço. Perfeita para famílias e grupos de até 9 pessoas em passeios pelas cachoeiras e centro histórico — e aceita pets.",
     highlights: [
       "Acomoda até 9 hóspedes em 3 quartos (cama de casal, beliche e camas de solteiro)",
       "Vista panorâmica para a cidade e montanhas de Diamantina",
       "1 banheiro, sala de estar acolhedora, copa e área de serviço",
       "Cozinha equipada com fogão, geladeira e airfryer",
-      "Wi-Fi disponível · Não possui garagem interna",
+      "Aceita pet mediante taxa · Wi-Fi disponível · Não possui garagem interna",
     ],
     photos: [
       "assets/fotos/03-recanto-cachoeira-dos-cristais/01-vista-serra-diamantina.jpg",
@@ -231,6 +235,7 @@ window.PROPERTIES = [
     petFriendly: true,
     towelsIncluded: true,
     cover: "assets/fotos/04-refugio-do-diamante/01-fachada-garagem.jpg",
+    coverPosition: "center 44%",
     logoDark: "assets/logos/04-refugio-do-diamante/light-on-dark.png",
     logoLight: "assets/logos/04-refugio-do-diamante/dark-on-light.png",
     shortDesc:
@@ -273,6 +278,7 @@ window.PROPERTIES = [
     petFriendly: true,
     towelsIncluded: false,
     cover: "assets/fotos/05-casa-diamante/01-fachada-garagem.jpg",
+    coverPosition: "center 34%",
     logoDark: "assets/logos/05-casa-diamante/light-on-dark.png",
     logoLight: "assets/logos/05-casa-diamante/dark-on-light.png",
     shortDesc:
