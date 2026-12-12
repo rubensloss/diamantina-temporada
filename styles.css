@@ -177,24 +177,25 @@ button, input, select { font-family: inherit; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
+  gap: 16px;
 }
 
 .brand-mark {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 12px;
   min-width: 0;
+  flex-shrink: 0;
 }
 .brand-monogram {
-  width: 40px;
-  height: 40px;
+  width: 38px;
+  height: 38px;
   border-radius: 50%;
   border: 1px solid rgba(204, 158, 86, 0.85);
   display: grid;
   place-items: center;
   font-family: var(--font-serif);
-  font-size: 16px;
+  font-size: 15px;
   letter-spacing: 0.08em;
   color: var(--gold);
   flex-shrink: 0;
@@ -206,43 +207,49 @@ button, input, select { font-family: inherit; }
 .brand-text { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
 .brand-name {
   font-family: var(--font-serif);
-  font-size: 20px;
+  font-size: 18.5px;
   font-weight: 500;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.11em;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 .brand-sub {
-  font-size: 9.5px;
-  letter-spacing: 0.28em;
+  font-size: 9px;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
   opacity: 0.78;
+  white-space: nowrap;
 }
 
 .header-nav-links {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: clamp(14px, 1.8vw, 26px);
+  flex-shrink: 0;
 }
 .header-nav-links a {
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 500;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  opacity: 0.88;
+  opacity: 0.9;
+  white-space: nowrap;
   transition: opacity 0.2s, color 0.2s;
 }
 .header-nav-links a:hover { opacity: 1; color: var(--gold); }
 .site-header.scrolled .header-nav-links a:hover { color: var(--gold-deep); }
 
-.header-actions { display: flex; align-items: center; gap: 14px; }
+.header-actions { display: flex; align-items: center; gap: 12px; flex-shrink: 0; }
 
 .header-wa-btn {
-  padding: 10px 18px;
-  font-size: 11px;
-  letter-spacing: 0.16em;
+  padding: 9px 15px;
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
   font-weight: 600;
   border: 1px solid rgba(255, 255, 255, 0.5);
+  white-space: nowrap;
+  flex-shrink: 0;
   transition: all 0.25s var(--ease);
 }
 .header-wa-btn:hover { background: var(--gold); border-color: var(--gold); color: var(--surface-onyx); }
@@ -333,10 +340,11 @@ button, input, select { font-family: inherit; }
 .drawer-visual-content p { color: var(--ivory-muted); font-size: 14px; margin-bottom: 22px; }
 
 .drawer-menu {
-  padding: 40px 56px;
+  padding: 24px 44px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
+  gap: 14px;
   overflow-y: auto;
   background: var(--surface-onyx);
 }
@@ -344,15 +352,15 @@ button, input, select { font-family: inherit; }
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding-bottom: 24px;
+  padding-bottom: 14px;
   border-bottom: 1px solid var(--border-dark);
 }
 .drawer-close {
   background: transparent;
   border: 1px solid var(--border-dark);
   color: var(--ivory);
-  width: 44px; height: 44px;
-  font-size: 22px;
+  width: 38px; height: 38px;
+  font-size: 20px;
   cursor: pointer;
   display: grid;
   place-items: center;
@@ -362,19 +370,20 @@ button, input, select { font-family: inherit; }
 
 .drawer-links {
   list-style: none;
-  margin: 28px 0;
+  margin: 0;
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 2px;
 }
 .drawer-links a {
   display: inline-block;
   font-family: var(--font-serif);
-  font-size: clamp(26px, 2.8vw, 38px);
+  font-size: clamp(18px, 1.9vw, 24px);
   font-weight: 400;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  padding: 4px 0;
+  line-height: 1.25;
+  padding: 3px 0;
   transition: color 0.2s, transform 0.25s var(--ease);
 }
 .drawer-links a:hover { color: var(--gold); transform: translateX(8px); }
@@ -382,8 +391,8 @@ button, input, select { font-family: inherit; }
 .drawer-houses-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 8px 18px;
-  padding: 20px 0;
+  gap: 5px 16px;
+  padding: 12px 0;
   border-top: 1px solid var(--border-dark);
   border-bottom: 1px solid var(--border-dark);
 }
@@ -392,19 +401,19 @@ button, input, select { font-family: inherit; }
   border: none;
   color: var(--ivory-muted);
   text-align: left;
-  font-size: 13px;
-  padding: 5px 0;
+  font-size: 12.5px;
+  padding: 3px 0;
   cursor: pointer;
   transition: color 0.2s;
 }
 .drawer-houses-grid button:hover { color: var(--gold); }
 
 .drawer-footer {
-  padding-top: 20px;
+  padding-top: 12px;
   display: flex;
   flex-wrap: wrap;
-  gap: 16px 28px;
-  font-size: 13px;
+  gap: 8px 22px;
+  font-size: 12px;
   color: var(--ivory-muted);
 }
 .drawer-footer a:hover { color: var(--gold); }
@@ -1107,6 +1116,45 @@ button, input, select { font-family: inherit; }
   font-weight: 600;
 }
 
+.qr-event-bar {
+  background: rgba(204, 158, 86, 0.10);
+  border: 1px solid rgba(204, 158, 86, 0.42);
+  padding: 14px 16px;
+  margin: -10px 0 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.qr-event-bar[hidden],
+.qr-vesperata-wrap[hidden] { display: none; }
+.qr-event-info {
+  font-size: 13px;
+  color: var(--ivory);
+  line-height: 1.45;
+}
+.qr-event-info strong { color: var(--gold-bright); }
+.qr-vesperata-wrap label {
+  display: block;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold-bright);
+  margin-bottom: 6px;
+}
+.qr-vesperata-wrap select {
+  width: 100%;
+  max-width: 100%;
+  padding: 11px 13px;
+  background: var(--surface-onyx);
+  border: 1px solid rgba(204, 158, 86, 0.45);
+  color: var(--ivory);
+  font-size: 13.5px;
+  outline: none;
+  cursor: pointer;
+}
+.qr-vesperata-wrap select:focus { border-color: var(--gold-bright); }
+
 .qr-inputs {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1615,8 +1663,13 @@ button, input, select { font-family: inherit; }
   .footer-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
   .footer-list a { overflow-wrap: anywhere; }
 
-  .drawer-menu { padding: 24px 18px; }
-  .drawer-houses-grid { grid-template-columns: minmax(0, 1fr); }
+  .drawer-menu { padding: 18px 18px; gap: 10px; }
+  .drawer-top { padding-bottom: 10px; }
+  .drawer-links { gap: 2px; }
+  .drawer-links a { font-size: 18px; padding: 2px 0; }
+  .drawer-houses-grid { grid-template-columns: minmax(0, 1fr); gap: 3px; padding: 10px 0; }
+  .drawer-houses-grid button { font-size: 12px; padding: 2px 0; }
+  .drawer-footer { padding-top: 10px; gap: 6px 14px; font-size: 11.5px; }
 
   .prop-modal { padding: 0; }
   .prop-modal-dialog { max-height: 100dvh; height: 100dvh; }

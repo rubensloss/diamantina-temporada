@@ -1,0 +1,10 @@
+{
+  "name": "Diamantina Temporada — Casas & Sítio em Diamantina MG",
+  "short_name": "Diamantina Temporada",
+  "description": "Casas para aluguel de temporada no Bairro Consolação e Sítio Candeias em Diamantina - MG. Reserva direta sem comissão.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F3EB",
+  "theme_color": "#14100C",
+  "lang": "pt-BR"
+}

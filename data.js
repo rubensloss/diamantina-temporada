@@ -5,11 +5,42 @@ window.SITE_CONFIG = {
   brandName: "Diamantina Temporada",
   brandMonogram: "DT",
   brandSubtitle: "Diamantina · MG",
+  siteUrl: "https://diamantinatemporada.com.br",
   whatsappNumber: "5538988214203",
   whatsappDisplay: "(38) 98821-4203",
   email: "maristelasavassi2@gmail.com",
   instagramHandle: "@sitiocandeias_",
   instagramUrl: "https://instagram.com/sitiocandeias_",
+};
+
+window.EVENTS_2027 = {
+  carnaval: {
+    checkin: "2027-02-05",
+    checkout: "2027-02-10",
+    label: "Carnaval 2027 (05/02 a 10/02/2027)",
+  },
+  vesperataDates: [
+    { sat: "2027-04-03", checkin: "2027-04-02", checkout: "2027-04-04", label: "03 de Abril de 2027 (Abertura)" },
+    { sat: "2027-04-17", checkin: "2027-04-16", checkout: "2027-04-18", label: "17 de Abril de 2027" },
+    { sat: "2027-04-24", checkin: "2027-04-23", checkout: "2027-04-25", label: "24 de Abril de 2027" },
+    { sat: "2027-05-08", checkin: "2027-05-07", checkout: "2027-05-09", label: "08 de Maio de 2027" },
+    { sat: "2027-05-15", checkin: "2027-05-14", checkout: "2027-05-16", label: "15 de Maio de 2027" },
+    { sat: "2027-05-22", checkin: "2027-05-21", checkout: "2027-05-23", label: "22 de Maio de 2027" },
+    { sat: "2027-06-05", checkin: "2027-06-04", checkout: "2027-06-06", label: "05 de Junho de 2027" },
+    { sat: "2027-06-12", checkin: "2027-06-11", checkout: "2027-06-13", label: "12 de Junho de 2027" },
+    { sat: "2027-06-19", checkin: "2027-06-18", checkout: "2027-06-20", label: "19 de Junho de 2027" },
+    { sat: "2027-07-03", checkin: "2027-07-02", checkout: "2027-07-04", label: "03 de Julho de 2027" },
+    { sat: "2027-07-10", checkin: "2027-07-09", checkout: "2027-07-11", label: "10 de Julho de 2027" },
+    { sat: "2027-07-17", checkin: "2027-07-16", checkout: "2027-07-18", label: "17 de Julho de 2027" },
+    { sat: "2027-08-07", checkin: "2027-08-06", checkout: "2027-08-08", label: "07 de Agosto de 2027" },
+    { sat: "2027-08-14", checkin: "2027-08-13", checkout: "2027-08-15", label: "14 de Agosto de 2027" },
+    { sat: "2027-08-21", checkin: "2027-08-20", checkout: "2027-08-22", label: "21 de Agosto de 2027" },
+    { sat: "2027-09-04", checkin: "2027-09-03", checkout: "2027-09-05", label: "04 de Setembro de 2027" },
+    { sat: "2027-09-18", checkin: "2027-09-17", checkout: "2027-09-19", label: "18 de Setembro de 2027" },
+    { sat: "2027-10-02", checkin: "2027-10-01", checkout: "2027-10-03", label: "02 de Outubro de 2027" },
+    { sat: "2027-10-09", checkin: "2027-10-08", checkout: "2027-10-10", label: "09 de Outubro de 2027" },
+    { sat: "2027-10-16", checkin: "2027-10-15", checkout: "2027-10-17", label: "16 de Outubro de 2027 (Encerramento)" },
+  ],
 };
 
 window.PROPERTIES = [
@@ -311,17 +342,32 @@ window.PROPERTIES = [
 window.EXPERIENCES = [
   {
     title: "Cachoeira dos Cristais",
-    desc: "Águas cristalinas e poços naturais no Parque Estadual do Biribiri, a poucos minutos da cidade.",
-    img: "assets/diamantina/cachoeira-cristais.jpg",
+    desc: "Queda em dois níveis e poço natural cristalino no Parque Estadual do Biribiri, a poucos minutos da cidade.",
+    img: "assets/diamantina/cachoeira-cristais-pro.jpg",
   },
   {
     title: "Cachoeira da Sentinela",
-    desc: "Quedas d'água refrescantes emolduradas pelas rochas douradas da Serra do Espinhaço.",
-    img: "assets/diamantina/cachoeira-sentinela.jpg",
+    desc: "Múltiplas quedas d'água sobre paredões alaranjados da Serra do Espinhaço, um dos cartões-postais do Biribiri.",
+    img: "assets/diamantina/cachoeira-sentinela-pro.jpg",
+  },
+  {
+    title: "Cachoeira da Água Limpa",
+    desc: "Águas transparentes e poço raso cercado por rochas douradas e vegetação nativa de Diamantina.",
+    img: "assets/diamantina/cachoeira-agua-limpa.jpg",
+  },
+  {
+    title: "Quedas do Parque do Biribiri",
+    desc: "Cascatas preservadas em meio à Serra do Espinhaço com trilhas leves e banhos revigorantes.",
+    img: "assets/diamantina/cachoeira-biribiri.jpg",
+  },
+  {
+    title: "Poços Naturais da Serra",
+    desc: "Piscinas naturais de fundo claro e águas calmas ideais para relaxar em família nos dias de sol.",
+    img: "assets/diamantina/pocos-sentinela.jpg",
   },
   {
     title: "Vesperata nas Sacadas",
-    desc: "O concerto a céu aberto mais famoso de Minas Gerais, tocado das sacadas coloniais.",
+    desc: "O concerto a céu aberto mais famoso de Minas Gerais — temporada 2027 de abril a outubro no Centro Histórico.",
     img: "assets/diamantina/vesperata.jpg",
   },
   {
@@ -331,7 +377,7 @@ window.EXPERIENCES = [
   },
   {
     title: "Vila Histórica de Biribiri",
-    desc: "Vila centenária cercada por serras, trilhas ecológicas e restaurantes típicos da região.",
+    desc: "Vila centenária cercada por serras, cachoeiras, trilhas ecológicas e restaurantes típicos da região.",
     img: "assets/diamantina/vila-biribiri.jpg",
   },
 ];

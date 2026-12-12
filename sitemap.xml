@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://diamantinatemporada.com.br/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://diamantinatemporada.com.br/assets/diamantina/diamantina-panoramica.jpg</image:loc>
+      <image:title>Diamantina Temporada — Vista panorâmica de Diamantina MG</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://diamantinatemporada.com.br/assets/diamantina/cachoeira-cristais-2.jpg</image:loc>
+      <image:title>Cachoeira dos Cristais — Parque Estadual do Biribiri, Diamantina MG</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://diamantinatemporada.com.br/assets/fotos/00-sitio-candeias/03-vista-externa-ampla.jpg</image:loc>
+      <image:title>Sítio Candeias em Diamantina MG — Nota 5,0 no Airbnb</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://diamantinatemporada.com.br/assets/fotos/01-casa-vesperata/00-fachada.jpg</image:loc>
+      <image:title>Casa Vesperata — Aluguel de Temporada Bairro Consolação Diamantina MG</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://diamantinatemporada.com.br/assets/fotos/04-refugio-do-diamante/01-fachada-garagem.jpg</image:loc>
+      <image:title>Refúgio do Diamante — Casa de Temporada com Garagem em Diamantina MG</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://diamantinatemporada.com.br/assets/fotos/05-casa-diamante/01-fachada-garagem.jpg</image:loc>
+      <image:title>Casa Diamante — Aluguel de Temporada em Diamantina MG</image:title>
+    </image:image>
+  </url>
+</urlset>

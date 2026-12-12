@@ -330,18 +330,63 @@
   // 8. Quick 30-Second Reservation Builder (Ônix & Ouro Section)
   const qrHousesWrap = document.getElementById("qrHouses");
   const qrOccasionsWrap = document.getElementById("qrOccasions");
+  const qrEventBar = document.getElementById("qrEventBar");
+  const qrEventInfo = document.getElementById("qrEventInfo");
+  const qrVesperataWrap = document.getElementById("qrVesperataWrap");
+  const qrVesperataDate = document.getElementById("qrVesperataDate");
   const qrIn = document.getElementById("qrCheckin");
   const qrOut = document.getElementById("qrCheckout");
   const qrGuests = document.getElementById("qrGuests");
   const qrPet = document.getElementById("qrPet");
   const qrSummaryText = document.getElementById("qrSummaryText");
   const qrSendBtn = document.getElementById("qrSendBtn");
+  const events2027 = window.EVENTS_2027;
 
   let qrSelectedHouse = "Sítio Candeias (até 13 hóspedes)";
   let qrSelectedOccasion = "Fim de semana";
 
   if (qrIn) qrIn.value = defaults.checkin;
   if (qrOut) qrOut.value = defaults.checkout;
+
+  if (qrVesperataDate && events2027?.vesperataDates) {
+    qrVesperataDate.innerHTML = events2027.vesperataDates
+      .map((d, idx) => `<option value="${idx}">${d.label}</option>`)
+      .join("");
+    qrVesperataDate.addEventListener("change", () => {
+      const picked = events2027.vesperataDates[Number(qrVesperataDate.value)];
+      if (picked) {
+        if (qrIn) qrIn.value = picked.checkin;
+        if (qrOut) qrOut.value = picked.checkout;
+        updateQrSummary();
+      }
+    });
+  }
+
+  function applyOccasionPreset(occasion) {
+    if (!qrEventBar || !qrEventInfo || !qrVesperataWrap) return;
+    if (occasion === "Carnaval 2027" && events2027?.carnaval) {
+      if (qrIn) qrIn.value = events2027.carnaval.checkin;
+      if (qrOut) qrOut.value = events2027.carnaval.checkout;
+      qrEventBar.hidden = false;
+      qrVesperataWrap.hidden = true;
+      qrEventInfo.innerHTML =
+        `<strong>Carnaval 2027 selecionado:</strong> 05/02/2027 (sexta) a 10/02/2027 (quarta de cinzas) — você pode ajustar as datas abaixo se desejar.`;
+    } else if (occasion === "Vesperata 2027" && events2027?.vesperataDates?.length) {
+      const idx = Number(qrVesperataDate?.value || 0);
+      const picked = events2027.vesperataDates[idx] || events2027.vesperataDates[0];
+      if (qrIn) qrIn.value = picked.checkin;
+      if (qrOut) qrOut.value = picked.checkout;
+      qrEventBar.hidden = false;
+      qrVesperataWrap.hidden = false;
+      qrEventInfo.innerHTML =
+        `<strong>Calendário oficial da Vesperata 2027:</strong> 20 sábados de abril a outubro. Selecione abaixo o fim de semana desejado:`;
+    } else {
+      qrEventBar.hidden = true;
+      qrVesperataWrap.hidden = true;
+      if (qrIn && qrIn.value.startsWith("2027-")) qrIn.value = defaults.checkin;
+      if (qrOut && qrOut.value.startsWith("2027-")) qrOut.value = defaults.checkout;
+    }
+  }
 
   if (qrHousesWrap) {
     const options = [
@@ -370,24 +415,35 @@
     qrOccasionsWrap.querySelectorAll(".qr-chip").forEach((c) => c.classList.remove("active"));
     btn.classList.add("active");
     qrSelectedOccasion = btn.dataset.qrOccasion;
+    applyOccasionPreset(qrSelectedOccasion);
     updateQrSummary();
   });
 
   function updateQrSummary() {
     if (!qrSummaryText) return;
     const petTxt = qrPet?.value === "Sim" ? " · Com pet" : "";
+    let occLabel = qrSelectedOccasion;
+    if (qrSelectedOccasion === "Vesperata 2027" && qrVesperataDate && events2027?.vesperataDates) {
+      const picked = events2027.vesperataDates[Number(qrVesperataDate.value)];
+      if (picked) occLabel = `Vesperata 2027 (${picked.label})`;
+    }
     qrSummaryText.innerHTML =
-      `<strong>${qrSelectedHouse}</strong> · ${qrSelectedOccasion}<br>` +
+      `<strong>${qrSelectedHouse}</strong> · ${occLabel}<br>` +
       `${fmtDate(qrIn?.value)} a ${fmtDate(qrOut?.value)} · ${qrGuests?.value || "6 pessoas"}${petTxt} — envio direto sem comissão.`;
   }
   [qrIn, qrOut, qrGuests, qrPet].forEach((el) => el?.addEventListener("change", updateQrSummary));
   updateQrSummary();
 
   qrSendBtn?.addEventListener("click", () => {
+    let occText = qrSelectedOccasion;
+    if (qrSelectedOccasion === "Vesperata 2027" && qrVesperataDate && events2027?.vesperataDates) {
+      const picked = events2027.vesperataDates[Number(qrVesperataDate.value)];
+      if (picked) occText = `Vesperata 2027 — ${picked.label}`;
+    }
     const msg =
       `Olá Yvoni! Montei meu pedido de reserva pelo site ${cfg.brandName}:\n\n` +
       `• Hospedagem: ${qrSelectedHouse}\n` +
-      `• Ocasião: ${qrSelectedOccasion}\n` +
+      `• Ocasião: ${occText}\n` +
       `• Chegada: ${fmtDate(qrIn?.value)}\n` +
       `• Partida: ${fmtDate(qrOut?.value)}\n` +
       `• Hóspedes: ${qrGuests?.value || "A confirmar"}\n` +
