@@ -106,7 +106,7 @@
     e.preventDefault();
     const house = heroHouse?.value || "Ainda não escolhi (pode me indicar a melhor opção)";
     const msg =
-      `Olá Yvoni! Vim pelo site ${cfg.brandName} e gostaria de consultar disponibilidade:\n\n` +
+      `Olá Agnaldo! Vim pelo site ${cfg.brandName} e gostaria de consultar disponibilidade:\n\n` +
       `• Hospedagem: ${house}\n` +
       `• Chegada: ${fmtDate(heroIn?.value)}\n` +
       `• Partida: ${fmtDate(heroOut?.value)}\n` +
@@ -295,7 +295,7 @@
   modalReserveBtn?.addEventListener("click", () => {
     if (!activeProp) return;
     const msg =
-      `Olá Yvoni! Gostei da *${activeProp.name}* no site ${cfg.brandName} e gostaria de consultar reserva:\n\n` +
+      `Olá Agnaldo! Gostei da *${activeProp.name}* no site ${cfg.brandName} e gostaria de consultar reserva:\n\n` +
       `• Hospedagem: ${activeProp.name}\n` +
       `• Chegada: ${fmtDate(modalIn?.value)}\n` +
       `• Partida: ${fmtDate(modalOut?.value)}\n` +
@@ -441,7 +441,7 @@
       if (picked) occText = `Vesperata 2027 — ${picked.label}`;
     }
     const msg =
-      `Olá Yvoni! Montei meu pedido de reserva pelo site ${cfg.brandName}:\n\n` +
+      `Olá Agnaldo! Montei meu pedido de reserva pelo site ${cfg.brandName}:\n\n` +
       `• Hospedagem: ${qrSelectedHouse}\n` +
       `• Ocasião: ${occText}\n` +
       `• Chegada: ${fmtDate(qrIn?.value)}\n` +
@@ -455,7 +455,7 @@
   // Sitio Event Direct Button
   document.getElementById("sitioEventBtn")?.addEventListener("click", () => {
     const msg =
-      `Olá Yvoni! Vi o *Sítio Candeias* no site ${cfg.brandName} e gostaria de orçamento para fim de semana / evento em família (churrasqueira, área externa e hospedagem). Quais datas vocês têm livres?`;
+      `Olá Agnaldo! Vi o *Sítio Candeias* no site ${cfg.brandName} e gostaria de orçamento para fim de semana / evento em família (churrasqueira, área externa e hospedagem). Quais datas vocês têm livres?`;
     openWhatsApp(msg);
   });
 
